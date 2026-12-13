@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>موقعي</title>
+<style>
+body { background: #111; color: white; text-align: center; font-family: Arial; }
+.box { background: #222; width: 300px; margin: 100px auto; padding: 20px; border-radius: 10px; }
+input { width: 90%; padding: 10px; margin: 10px; border-radius: 5px; }
+button { background: green; color: white; padding: 10px 20px; border: none; border-radius: 5px; }
+</style>
+</head>
+<body>
+<div class="box">
+<h2>مرحبا بموقعي 🔥</h2>
+<p>سجل دخول</p>
+<input type="text" placeholder="اسم المستخدم"><br>
+<input type="password" placeholder="كلمة السر"><br>
+<button>دخول</button>
+<p>صممه عباس</p>
+</div>
+</body>
+</html>
